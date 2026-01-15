@@ -1,0 +1,1 @@
+const newParticle = 'const logoWidth = logoHeight * (350 / 100)' + '\n      const centerX = canvas.width / 2' + '\n      const centerY = canvas.height / 2' + '\n      const isGoldLogo = x  - logoWidth / 2 

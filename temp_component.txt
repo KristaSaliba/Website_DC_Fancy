@@ -1,0 +1,9 @@
+'use client'  
+  
+import React, { useRef, useEffect, useState } from 'react'  
+  
+export default function Component() {  
+  const canvasRef = useRef<HTMLCanvasElement>(null)  
+  const mousePositionRef = useRef({ x: 0, y: 0 })  
+  const isTouchingRef = useRef(false)  
+  const [isMobile, setIsMobile] = useState(false) 

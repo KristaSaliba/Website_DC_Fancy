@@ -1,0 +1,1 @@
+const fs = require('fs'); const lines = fs.readFileSync('darius-logo-particles.tsx', 'utf8').split('\n'); lines[130] = "            scatteredColor: isGoldLogo ? '#f4d03f' : '#ffffff',"; fs.writeFileSync('darius-logo-particles.tsx', lines.join('\n'));  
